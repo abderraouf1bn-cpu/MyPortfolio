@@ -7,11 +7,10 @@ import {
   FaJava,
   FaShieldAlt,
   FaGithub,
-  FaLinkedin,
 } from "react-icons/fa";
-import { SiTypescript, SiNextdotjs, SiTailwindcss } from "react-icons/si";
+import { SiMysql, SiExpress, SiTypescript, SiNextdotjs } from "react-icons/si";
+import { AiFillLinkedin, AiFillGithub, AiOutlineMail } from "react-icons/ai";
 import ThemeToggle from "./ThemeToggle";
-import { AiFillGithub, AiFillLinkedin, AiOutlineMail } from "react-icons/ai";
 const skills = [
   { icon: <FaHtml5 />, name: "HTML5" },
   { icon: <FaCss3Alt />, name: "CSS3" },
@@ -21,12 +20,14 @@ const skills = [
   { icon: <SiNextdotjs />, name: "Next.js" },
   { icon: <FaGitAlt />, name: "Git" },
   { icon: <FaJava />, name: "Java" },
+  { icon: <SiMysql />, name: "MySQL" },
+  { icon: <SiExpress />, name: "Express.js" },
   { icon: <FaShieldAlt />, name: "Web Security", security: true },
 ];
 const contacts = [
-  { name: "Email", icon: <AiOutlineMail />, link: "raouxfbn@gmail.com" },
-{ name: "LinkedIn", icon: <AiFillLinkedin />, link: "https://www.linkedin.com/in/benbaba-mohamed-abderraouf-58170a3a0?utm_source=share_via&utm_content=profile&utm_medium=member_android" },
-{ name: "GitHub", icon: <AiFillGithub />, link: "https://github.com/abderraouf1bn-cpu" },
+  { name: "Email", icon: <AiOutlineMail />, link: "mailto:raouxfbn@gmail.com" },
+  { name: "LinkedIn", icon: <AiFillLinkedin />, link: "https://www.linkedin.com/in/benbaba-mohamed-abderraouf-58170a3a0" },
+  { name: "GitHub", icon: <AiFillGithub />, link: "https://github.com/abderraouf1bn-cpu" },
 ];
 
 export default function Home() {
@@ -39,8 +40,7 @@ export default function Home() {
             <li><a href="#skills" className="nav-link">Skills</a></li>
             <li><a href="#about" className="nav-link">About</a></li>
             <li><a href="#projects" className="nav-link">Projects</a></li>
-            <li><a href="#contact" className="nav-link">Contact</a></li>
-            
+            <li><a href="#contact" className="nav-link">Contact</a></li>            
           </ul>
 
           <div className="nav-actions">
@@ -49,22 +49,20 @@ export default function Home() {
         </div>
       </nav>
 
-      <section id="hero" className="hero-section">
-        <div className="hero-container">
-          <div className="hero-text">
-            <h1 className="hero-title">
-              Hi, I'm <span className="gradient-text">Benbaba Mohamed Abderraouf</span>
-            </h1>
-            <p className="hero-subtitle">Full Stack Developer</p>
-            <p className="hero-description">
+      <section id="my" className="my-section">
+        <div className="my-container">
+          <div className="my-text">
+            <p className="my-greeting">Hi, I'm</p><strong>   Benbaba Mohamed Abderraouf</strong>
+            <p className="my-subtitle">Full Stack Web Developer</p>
+            <p className="my-description">
               High-performance websites / applications using modern technologies
             </p>
           </div>
-          <div className="hero-image-wrapper">
+          <div className="my-image-wrapper">
             <img
               src="/raouf.jpg"
               alt="Profile Image"
-              className="hero-image"
+              className="my-image"
             />
           </div>
         </div>
@@ -78,10 +76,10 @@ export default function Home() {
     <div className="about-content">
       <div className="about-text">
         <p className="about-description">
-          I'm <strong>Benbaba Mohamed Abderraouf</strong>,I started with curiosity and turned it into craft. Today, I specialize in 
-  building modern web experiences from the ground up — from pixel-perfect 
-  interfaces to robust API architecture. I turn ideas into clean, scalable, 
-  and high-performance products using Next.js, React, and TypeScript. With a 
+          I'm <strong>Benbaba Mohamed Abderraouf</strong>  student in saad dahleb university and membre in CSCC club. I started with curiosity and turned it into craft. Today, I specialize in 
+  building modern web experiences from the ground up — from pixel-perfect
+  interfaces to robust API architecture. I turn ideas into clean, scalable,
+  and high-performance products using Next.js, React, and TypeScript. With a
   background in web security, I write code that's not just functional, but safe.
         </p>
         <p className="about-description">
@@ -112,7 +110,7 @@ export default function Home() {
           <h2 className="skills-title">
             My <span className="gradient-text">Skills</span>
           </h2>
-          <p className="skills-subtitle">Technologies I work with</p>
+          <p className="skills-subtitle"></p>
 
           <div className="skills-grid">
             {skills.map((skill) => (
@@ -139,7 +137,7 @@ export default function Home() {
           <img src="/warid-preview.png" alt="BloodLink Project" className="project-image" />
         </div>
         <div className="project-content">
-          <h3 className="project-name">BloodLink</h3>
+          <h3 className="project-name">Warid</h3>
           <p className="project-description">
             A blood donation platform connecting donors with people in need, built with React.
           </p>

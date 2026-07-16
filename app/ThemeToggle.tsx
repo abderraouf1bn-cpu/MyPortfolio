@@ -5,7 +5,6 @@ import { FaMoon, FaSun } from "react-icons/fa";
 
 export default function ThemeToggle() {
   const [theme, setTheme] = useState("light");
-
   useEffect(() => {
     const saved = localStorage.getItem("theme") || "light";
     setTheme(saved);
